@@ -29,7 +29,7 @@ const blogPosts: BlogPost[] = [
     excerpt: "Discover why the pink and green duotone effect is so visually appealing and how it affects viewer emotions and perceptions.",
     date: "September 1, 2025",
     readTime: "6 min read",
-    category: "Design",
+    category: "Psychology",
     image: "/api/placeholder/400/250"
   },
   {
@@ -48,6 +48,15 @@ const blogPosts: BlogPost[] = [
     date: "August 28, 2025",
     readTime: "7 min read",
     category: "History",
+    image: "/api/placeholder/400/250"
+  },
+  {
+    id: "duotone-mobile-photography",
+    title: "Mobile Duotone Photography: Tips and Techniques",
+    excerpt: "Master the art of creating stunning duotone effects with your smartphone camera and mobile editing apps.",
+    date: "August 26, 2025",
+    readTime: "4 min read",
+    category: "Mobile",
     image: "/api/placeholder/400/250"
   }
 ];
