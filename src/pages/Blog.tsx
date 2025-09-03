@@ -21,7 +21,7 @@ const blogPosts: BlogPost[] = [
     date: "September 2, 2025",
     readTime: "8 min read",
     category: "Tutorial",
-    image: "/api/placeholder/400/250"
+    image: "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1964&q=80"
   },
   {
     id: "pink-green-color-psychology",
@@ -30,7 +30,7 @@ const blogPosts: BlogPost[] = [
     date: "September 1, 2025",
     readTime: "6 min read",
     category: "Psychology",
-    image: "/api/placeholder/400/250"
+    image: "https://images.unsplash.com/photo-1557804506-669a67965ba0?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1974&q=80"
   },
   {
     id: "browser-image-processing",
@@ -39,7 +39,7 @@ const blogPosts: BlogPost[] = [
     date: "August 30, 2025",
     readTime: "5 min read",
     category: "Technology",
-    image: "/api/placeholder/400/250"
+    image: "https://images.unsplash.com/photo-1563986768494-4dee2763ff3f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80"
   },
   {
     id: "duotone-history-design",
@@ -48,7 +48,7 @@ const blogPosts: BlogPost[] = [
     date: "August 28, 2025",
     readTime: "7 min read",
     category: "History",
-    image: "/api/placeholder/400/250"
+    image: "https://images.unsplash.com/photo-1541701494587-cb58502866ab?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80"
   },
   {
     id: "duotone-mobile-photography",
@@ -57,7 +57,7 @@ const blogPosts: BlogPost[] = [
     date: "August 26, 2025",
     readTime: "4 min read",
     category: "Mobile",
-    image: "/api/placeholder/400/250"
+    image: "https://images.unsplash.com/photo-1512486130939-2c4f79935e4f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1480&q=80"
   }
 ];
 
@@ -81,8 +81,8 @@ const Blog = () => {
           <div className="md:flex">
             <div className="md:w-1/2">
               <img 
-                src="/api/placeholder/600/400" 
-                alt="Featured post" 
+                src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1964&q=80" 
+                alt="Complete Guide to Duotone Photography Effects with pink and green color combinations" 
                 className="w-full h-64 md:h-full object-cover"
               />
             </div>
