@@ -58,6 +58,60 @@ const blogPosts: BlogPost[] = [
     readTime: "4 min read",
     category: "Mobile",
     image: "https://images.unsplash.com/photo-1512486130939-2c4f79935e4f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1480&q=80"
+  },
+  {
+    id: "accessibility-color-blind-duotone",
+    title: "Creating Accessible Duotone Images for Color-Blind Users",
+    excerpt: "Learn how to design duotone effects that are inclusive and accessible to users with color vision differences.",
+    date: "August 24, 2025",
+    readTime: "9 min read",
+    category: "Accessibility",
+    image: "https://images.unsplash.com/photo-1559757148-5c350d0d3c56?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80"
+  },
+  {
+    id: "social-media-duotone-marketing",
+    title: "Social Media Marketing with Duotone Photography",
+    excerpt: "Leverage the power of duotone effects to create engaging social media content that drives brand awareness and engagement.",
+    date: "August 22, 2025",
+    readTime: "12 min read",
+    category: "Marketing",
+    image: "https://images.unsplash.com/photo-1611224923853-80b023f02d71?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80"
+  },
+  {
+    id: "professional-duotone-techniques",
+    title: "Professional Photography Techniques for Duotone Effects",
+    excerpt: "Master advanced techniques used by professional photographers to create stunning duotone images that stand out.",
+    date: "August 20, 2025",
+    readTime: "15 min read",
+    category: "Professional",
+    image: "https://images.unsplash.com/photo-1606983340126-99ab4feaa64a?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80"
+  },
+  {
+    id: "color-perception-digital-images",
+    title: "The Science of Color Perception in Digital Images",
+    excerpt: "Explore the fascinating science behind how we perceive colors in digital images and how it affects duotone photography.",
+    date: "August 18, 2025",
+    readTime: "18 min read",
+    category: "Science",
+    image: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80"
+  },
+  {
+    id: "duotone-small-business-branding",
+    title: "Duotone Photography for Small Business Branding",
+    excerpt: "Discover how small businesses can use duotone photography to create professional, memorable brand imagery on a budget.",
+    date: "August 16, 2025",
+    readTime: "14 min read",
+    category: "Business",
+    image: "https://images.unsplash.com/photo-1556761175-5973dc0f32e7?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80"
+  },
+  {
+    id: "advanced-duotone-effects",
+    title: "Advanced Photo Editing: Beyond Basic Duotone Effects",
+    excerpt: "Take your duotone skills to the next level with advanced techniques, custom workflows, and professional-grade results.",
+    date: "August 14, 2025",
+    readTime: "16 min read",
+    category: "Advanced",
+    image: "https://images.unsplash.com/photo-1586717791821-3f44a563fa4c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80"
   }
 ];
 
