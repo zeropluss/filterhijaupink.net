@@ -327,6 +327,16 @@ const Index = () => {
               marjono
             </a>
           </p>
+        <p className="text-xs text-muted-foreground mt-2">
+          <a
+            href="https://crystalupscaler.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-primary underline hover:text-primary/80"
+          >
+            CrystalUpscaler
+          </a>
+        </p>
         </footer>
         
         {/* Mobile spacer to prevent sticky download from covering footer */}
