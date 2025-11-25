@@ -201,6 +201,9 @@ const Contact = () => {
           <p className="text-sm text-muted-foreground">
             © 2025 Filterhijaupink. All rights reserved.
           </p>
+        <p>
+          <a href="https://flux2dev.org/" target="_blank" rel="noopener noreferrer">Flux 2 Dev</a>
+        </p>
         </footer>
       </div>
     </div>
